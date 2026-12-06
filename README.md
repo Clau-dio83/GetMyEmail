@@ -3,7 +3,7 @@
 > **Stop paying $30–$50/month for GMass, Mailmeteor, or YAMM.**  
 > GetMyEmail is a powerful, privacy-first, 100% free cold email engine that runs entirely inside your Google account.
 
-    <img width="640" height="360" alt="Gemini_Generated_Gif_bwvqyrbwvqyrbwvq" src="https://github.com/user-attachments/assets/d65dedbe-5647-45fa-815b-710f40d62e4e" />
+<img width="640" height="360" alt="Gemini_Generated_Gif_bwvqyrbwvqyrbwvq (1)" src="https://github.com/user-attachments/assets/25dd30bc-9214-4b56-84ec-86201b24dc73" />
     
 ---
 
